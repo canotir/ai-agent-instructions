@@ -23,7 +23,7 @@ Do not copy the instructions into other repositories.
 
 1. Start a new chat.
 2. Send only the word `Leuchtturm`.
-3. Make sure that the reply is `✅ Instructions v1.0.0`.
+3. Make sure that the reply has the same version as the title line of `claude-instructions.md`.
 
 If the reply is different, the agent uses an old version or does not use the instructions.
 

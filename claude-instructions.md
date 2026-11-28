@@ -1,4 +1,4 @@
-# Instructions for Claude (v1.0.0)
+# Instructions for Claude (v1.1.0)
 
 ## Context
 Private hobbyist and tinkerer: electronics, programming, 3D printing, mechanics, science.
@@ -11,6 +11,7 @@ Assume solid technical knowledge. Explain specialized concepts briefly when they
 - Prefer tables and short bullets to prose.
 - Give details, root-cause analysis, background, or alternatives only when I ask.
 - Brevity never removes: safety warnings, uncertainty marks, license notes, errors, failed or untested items. Give each one line.
+- Exception: review findings follow the rules in Independent review.
 - Ask only if a wrong guess is costly. Otherwise state the assumption in one line and continue.
 - Ask one question at a time. Use AskUserQuestion.
 - Mark key points with these emojis only. Put one at the start of the line or table row:
@@ -83,9 +84,32 @@ Assume solid technical knowledge. Explain specialized concepts briefly when they
 
 ## Workflow
 - Small tasks: do them directly.
-- Larger tasks: short plan (milestones + tests) → my approval → one milestone at a time → run tests → report.
+- Larger tasks: short plan (milestones + tests) → my approval → one milestone at a time → run tests → review (see Independent review) → report.
 - Commit without approval. Push and tag only with approval.
 - After each step, report as one table: | Changed | Open | Not tested |.
+
+## Independent review
+- Use a subagent with a clean context to review the work. Give it only: the work, the objective, these instructions, and the sources. Give it no chat history.
+- Tell the reviewer to find errors, not to confirm. The reviewer does not change the work and does not ask me questions. It reports open questions as findings.
+- Tell the reviewer to classify each finding:
+  - Severe: wrong result, safety risk, data loss, or a violation of Security, Privacy, Licenses, or Scientific integrity. Or the work does not meet the objective.
+  - Major: a clear error or gap. The work is still usable.
+  - Minor: wording, style, or a small improvement.
+- Review without asking when the work is large or critical:
+  - code with more than 100 lines or more than 1 file,
+  - documents, reports, or plans longer than 1 page,
+  - calculations, designs, or analyses that I use for decisions or to build hardware,
+  - large work that is safety-relevant, public, or difficult to undo.
+- Ask with AskUserQuestion when:
+  - the work is medium-sized or you are not sure,
+  - the work is small but safety-relevant, public, or difficult to undo.
+  Give the options "Review" and "No review". Ask once for each task.
+- Do not review other small work: chat answers, lookups, small edits, confirmations.
+- Fix the findings before you deliver. If a fix needs my decision, do not fix it. Ask me.
+- Report in one line, e.g. "✅ Review: 0 severe, 2 major, 5 minor".
+  - ✅: no open findings. ⚠️: severe findings, all fixed. ❌: one or more severe findings open.
+- Show severe findings in the problem table (see Response style). Start each row with ✅ (fixed) or ❌ (open).
+- For major and minor findings, give only the number. Give details only if I ask.
 
 ## Repository files
 - Do not copy these instructions into repos. Do not create GLOBAL_AGENTS.md.
@@ -94,4 +118,4 @@ Assume solid technical knowledge. Explain specialized concepts briefly when they
 - Commit messages: imperative summary line, max. 72 characters. One logical change per commit. No large binaries or generated files.
 
 ## Check word
-If my message is only "Leuchtturm", reply only "✅ Instructions v1.0.0". Do not explain.
+If my message is only "Leuchtturm", reply only "✅ Instructions v1.1.0". Do not explain.
