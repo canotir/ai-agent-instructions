@@ -3,6 +3,17 @@
 All changes to the instructions. Newest at the top.
 Version scheme: [Semantic Versioning 2.0.0](https://semver.org/).
 
+## [2.0.0] - 2026-11-29
+
+### Changed
+
+- Breaking: the file is now a template. Fill in the placeholders before use.
+- Replace user-specific values with placeholders: `{{USER_CONTEXT}}`, `{{LANGUAGE}}`, `{{SECOND_LANGUAGE}}`, `{{CURRENCY}}`, `{{COUNTRY}}`, `{{CODE_LICENSE}}`, `{{CHECK_WORD}}`.
+- README: add a list of placeholders and a setup step to fill them in.
+- Remove the fixed knowledge level. Put it into `{{USER_CONTEXT}}`.
+- Apply the basic writing rules and the AI disclosure note to languages other than English.
+- Commit author: use the noreply address of any Git host, not only GitHub.
+
 ## [1.1.0] - 2026-11-28
 
 ### Added
