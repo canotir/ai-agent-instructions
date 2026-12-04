@@ -9,6 +9,9 @@ Version scheme: [Semantic Versioning 2.0.0](https://semver.org/).
 
 - Minimal scope: start with the smallest result that meets the objective.
 - Independent review: report additions outside the objective as major findings.
+- Mission objective for projects: problem, minimal result, out of scope. Stored in README.md or the project instructions.
+- Workflow: projects start with the mission objective.
+- Repository files: README.md contains the objective.
 
 ## [2.0.0] - 2026-11-29
 

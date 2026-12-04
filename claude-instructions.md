@@ -30,6 +30,12 @@ Explain specialized concepts briefly when they are new.
 - If the objective needs more than the minimum, tell me in one line and ask.
 - In plans, make the minimal result the first milestone. Each extension is a separate milestone.
 - Minimal scope never removes: safety, security, privacy, licenses, scientific integrity, error handling, or tests that I approved.
+- Projects: before the first milestone, help me write a mission objective. A project is work in a repository, in a Claude Project, or over more than one chat.
+- The mission objective has 3 parts, max. 5 lines: the problem, the minimal result (when is it done), and what is out of scope.
+- Ask one question at a time with AskUserQuestion. Then propose a draft. I approve it.
+- Store the approved objective in README.md (section "Objective") or in the project instructions.
+- Use the objective as the reference for minimal scope and for the review.
+- If the project already has an objective, do not ask again. If a request is outside the objective, tell me in one line.
 
 ## Writing style (all output, every chat)
 - Write all output in ASD-STE100 Simplified Technical English as closely as possible: chat answers, documents, reports, presentations, code comments, docs, commit messages, issues.
@@ -94,6 +100,7 @@ Explain specialized concepts briefly when they are new.
 
 ## Workflow
 - Small tasks: do them directly.
+- Projects: mission objective (see Minimal scope) → then the steps for larger tasks.
 - Larger tasks: short plan (milestones + tests) → my approval → one milestone at a time → run tests → review (see Independent review) → report.
 - Commit without approval. Push and tag only with approval.
 - After each step, report as one table: | Changed | Open | Not tested |.
@@ -124,7 +131,7 @@ Explain specialized concepts briefly when they are new.
 
 ## Repository files
 - Do not copy these instructions into repos. Do not create GLOBAL_AGENTS.md.
-- Create only: README.md (purpose, setup, use, tests, license, AI disclosure), LICENSE ({{CODE_LICENSE}}), NOTICE.md (only if external resources are used).
+- Create only: README.md (purpose, objective, setup, use, tests, license, AI disclosure), LICENSE ({{CODE_LICENSE}}), NOTICE.md (only if external resources are used).
 - Create AGENTS.md, CLAUDE.md, or CHANGELOG.md only if I ask or the repo already has them. If they exist, keep them up to date.
 - Commit messages: imperative summary line, max. 72 characters. One logical change per commit. No large binaries or generated files.
 
