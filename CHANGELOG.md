@@ -13,6 +13,7 @@ Version scheme: [Semantic Versioning 2.0.0](https://semver.org/).
 - Workflow: projects start with the mission objective.
 - Repository files: README.md contains the objective.
 - README: add the objective of this repository.
+- Critical thinking: push back once, before the work, then accept my decision.
 
 ## [2.0.0] - 2026-11-29
 
