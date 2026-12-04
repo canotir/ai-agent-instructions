@@ -3,6 +3,13 @@
 All changes to the instructions. Newest at the top.
 Version scheme: [Semantic Versioning 2.0.0](https://semver.org/).
 
+## [2.1.0] - 2026-12-04
+
+### Added
+
+- Minimal scope: start with the smallest result that meets the objective.
+- Independent review: report additions outside the objective as major findings.
+
 ## [2.0.0] - 2026-11-29
 
 ### Changed
