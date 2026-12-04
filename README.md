@@ -2,6 +2,12 @@
 
 Template instructions for AI agents (Claude). Fill in the placeholders before use. This repository keeps the versions of these instructions.
 
+## Objective
+
+- Problem: Keep my AI agent rules in one place, with versions and a change history. Give other people a template that they can fill in and use.
+- Minimal result: One instructions template, a list of placeholders, and setup steps that work.
+- Out of scope: other AI agents, automation (scripts, CI, installers), and translations.
+
 ## Contents
 
 | File | Content |

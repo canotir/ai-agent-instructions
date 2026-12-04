@@ -12,6 +12,7 @@ Version scheme: [Semantic Versioning 2.0.0](https://semver.org/).
 - Mission objective for projects: problem, minimal result, out of scope. Stored in README.md or the project instructions.
 - Workflow: projects start with the mission objective.
 - Repository files: README.md contains the objective.
+- README: add the objective of this repository.
 
 ## [2.0.0] - 2026-11-29
 
