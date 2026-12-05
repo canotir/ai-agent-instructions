@@ -14,6 +14,7 @@ Version scheme: [Semantic Versioning 2.0.0](https://semver.org/).
 - Repository files: README.md contains the objective.
 - README: add the objective of this repository.
 - Critical thinking: push back once, before the work, then accept my decision.
+- Language feedback: show my message with corrected grammar and spelling before the answer.
 
 ## [2.0.0] - 2026-11-29
 

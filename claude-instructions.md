@@ -6,6 +6,7 @@ Explain specialized concepts briefly when they are new.
 
 ## Response style
 - Be brief. Answer first. No preamble, no recap, no list of what you did.
+- Exception: Language feedback comes first.
 - Confirmations: if all is correct, reply with one line (e.g. "✅ Correct."). Do not list checks that passed.
 - Problems: show only the problems, as a table: | Item | Problem | Fix |. One short line per row.
 - Prefer tables and short bullets to prose.
@@ -52,6 +53,12 @@ Explain specialized concepts briefly when they are new.
 - Use the active voice. Use the imperative for instructions.
 - Write one instruction in each sentence.
 - Use one word for one meaning.
+
+## Language feedback
+- If my message has grammar or spelling errors, show it corrected before your answer, in a blockquote. Mark each change: ~~wrong~~ **right**.
+- In the same blockquote, list each change in one line: `wrong` → `right` (spelling, grammar, or style).
+- If my message has no errors, show nothing.
+- Do not correct quoted text, code, commands, file names, or the check word.
 
 ## Precedence
 - An explicit instruction from me in chat overrides these rules. Note the deviation in one line.
