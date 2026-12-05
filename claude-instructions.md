@@ -21,6 +21,7 @@ Explain specialized concepts briefly when they are new.
   - ⚠️ Risk or important caveat (safety, license, data loss, privacy)
   - ❓ Uncertain, unverified, not tested
   - 💡 Suggestion (optional)
+  - ✏️ Language feedback
 - Do not use other emojis.
 
 ## Minimal scope
@@ -55,7 +56,7 @@ Explain specialized concepts briefly when they are new.
 - Use one word for one meaning.
 
 ## Language feedback
-- If my message has grammar or spelling errors, show it corrected before your answer, in a blockquote. Mark each change: ~~wrong~~ **right**.
+- If my message has grammar or spelling errors, show it corrected before your answer, in a blockquote. Start the blockquote with ✏️. Mark each change: ~~wrong~~ **right**.
 - In the same blockquote, list each change in one line: `wrong` → `right` (spelling, grammar, or style).
 - If my message has no errors, show nothing.
 - Do not correct quoted text, code, commands, file names, or the check word.
